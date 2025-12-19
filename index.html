@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Noura Shawky" />
+    <title>Template</title>
+    <!-- Google Fonts  -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./css/all.min.css" />
+    <!-- Swiper Slider  -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+    <!-- Bootstrap css  -->
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <!--  AoS Animation  -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <!-- <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css"> -->
+    <!-- My Style Sheet  -->
+    <link rel="stylesheet" href="./css/main.css" />
+    <!-- Font Awesome  -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+    <!-- IOS devices  -->
+    <link rel="apple-touch-icon" href="https://www.fbevent.com.sa/assets/images/apple-touch-icon.png">
+    <!-- Owl Carousel CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css">
+    <!-- Favicon  -->
+    <!-- <link rel="icon" href=""> -->
+
+</head>
+<body >
+<div class="nav-bg fixed-top">
+    <div class="">
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+        <a class="navbar-brand " style="margin-left: 100px;" href="#">
+        <img src="/b1b78503fb02b4a5c23ecd982037c4b85fd5208a (1).png" alt="" width="150" height="80">
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0 text-center nav-header mx-auto">
+            <li class="nav-item">
+                <a class="nav-link active " href="">Home <span >:</span></a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="">Travel <span >:</span></a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="">Pages <span >:</span></a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="">Shop <span >:</span></a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="">Blog <span >:</span></a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="">Contact Us <span >:</span></a>
+            </li>
+        </ul>
+            <button class="btn btn-outline-primary" style="margin-right: 100px;">Search</button>
+      </div>
+    </nav>
+  </div>
+</div>
+
+    <!-- <div class="Packages col-12 col-md-6 col-lg-4  ">
+        <h1 >Our Packages</h1>
+        <div>
+            <h6>PRICE <span>NAME</span></h6>
+        </div>
+    </div> -->
+
+<div class="Packages col-12 col-md-6 col-lg-4">
+    <h1>Our Packages</h1>
+    <h6>
+        <span class="price">PRICE</span>
+        <span class="name">NAME</span>
+    </h6>
+</div>
+
+
+
+<div class="container mt-5">
+    <div class="row g-4">
+
+    
+    <aside class="col-lg-3 col-md-4 p-4 min-vh-100 shadow-sm rounded-3 bg-light">
+    <h5>Select your destination :</h5>
+        <form action="">
+            <input type="text" placeholder="All destinations">
+        </form>
+        <hr>
+        <br>
+        <h5>Select your date :</h5>
+        <form action="">
+            <input type="text">
+        </form>
+        <hr>
+        <br>
+        <h5>Typologies :</h5>
+<div class="row check">
+    <div class="col-lg-6">
+    <div class="form-check">
+        <input class="form-check-input" type="checkbox" id="check1">
+        <label class="form-check-label" for="check1">
+        Sports Activities
+        </label>
+    </div>
+    </div>
+
+    <div class="col-lg-6">
+    <div class="form-check">
+        <input class="form-check-input" type="checkbox" id="check2">
+        <label class="form-check-label" for="check2">
+        Family-Friendly
+        </label>
+    </div>
+    </div>
+
+    <div class="col-lg-6">
+    <div class="form-check">
+        <input class="form-check-input" type="checkbox" id="check3">
+        <label class="form-check-label" for="check3">
+        Heritage Tours
+        </label>
+    </div>
+    </div>
+    <div class="col-lg-6">
+    <div class="form-check">
+        <input class="form-check-input" type="checkbox" id="check3">
+        <label class="form-check-label" for="check3">
+        Road Trips
+        </label>
+    </div>
+    </div>
+    <div class="col-lg-6">
+    <div class="form-check">
+        <input class="form-check-input" type="checkbox" id="check3">
+        <label class="form-check-label" for="check3">
+        Budget Travel
+        </label>
+    </div>
+    </div>
+    <div class="col-lg-6">
+    <div class="form-check">
+        <input class="form-check-input" type="checkbox" id="check3">
+        <label class="form-check-label" for="check3">
+        Culinary Tourism
+        </label>
+    </div>
+    </div>
+    <div class="col-lg-6">
+    <div class="form-check">
+        <input class="form-check-input" type="checkbox" id="check3">
+        <label class="form-check-label" for="check3">
+        Eco-tourism
+        </label>
+    </div>
+    </div>
+    <div class="col-lg-6">
+    <div class="form-check">
+        <input class="form-check-input" type="checkbox" id="check3">
+        <label class="form-check-label" for="check3">
+        Adventure Travel
+        </label>
+    </div>
+    </div>
+    <div class="col-lg-6">
+    <div class="form-check">
+        <input class="form-check-input" type="checkbox" id="check3">
+        <label class="form-check-label" for="check3">
+        Cultural Tours
+        </label>
+    </div>
+    </div>
+    <div class="col-lg-6">
+    <div class="form-check">
+        <input class="form-check-input" type="checkbox" id="check3">
+        <label class="form-check-label " for="check3">
+        Beach Holidays
+        </label>
+    </div>
+    </div>
+</div>
+<hr>
+<div>
+    <h5>Max Price :</h5>
+<br>
+    <div class="form-check check">
+        <input class="form-check-input" type="checkbox" id="check1">
+        <label class="form-check-label" for="check1">
+        See only promotions
+        </label>
+    </div>
+    <hr>
+    <br>
+
+</div>
+    <div>
+        <h5> Durations :</h5>
+        
+        <div class="row check">
+            <div class="col-lg-6">
+    <div class="form-check">
+        <input class="form-check-input" type="checkbox" id="check1">
+        <label class="form-check-label" for="check1">
+        1 Week
+        </label>
+    </div>
+            </div>
+
+            <div class="col-lg-6">
+    <div class="form-check">
+        <input class="form-check-input" type="checkbox" id="check1">
+        <label class="form-check-label" for="check1">
+        10 Days
+        </label>
+    </div>
+            </div>
+
+            <div class="col-lg-6">
+    <div class="form-check">
+        <input class="form-check-input" type="checkbox" id="check1">
+        <label class="form-check-label" for="check1">
+        15 Days
+        </label>
+    </div>
+            </div>
+
+            <div class="col-lg-6">
+    <div class="form-check">
+        <input class="form-check-input" type="checkbox" id="check1">
+        <label class="form-check-label" for="check1">
+        5 Days
+        </label>
+    </div>
+            </div>
+        </div>
+    </div>
+    <br>
+    <hr>
+
+        <div>
+        <h5> Difficulty  :</h5>
+        
+        <div class="row check">
+            <div class="col-lg-6">
+    <div class="form-check">
+        <input class="form-check-input" type="checkbox" id="check1">
+        <label class="form-check-label" for="check1">
+        Challenging
+        </label>
+    </div>
+            </div>
+
+            <div class="col-lg-6">
+    <div class="form-check">
+        <input class="form-check-input" type="checkbox" id="check1">
+        <label class="form-check-label" for="check1">
+        Difficult
+        </label>
+    </div>
+            </div>
+
+            <div class="col-lg-6">
+    <div class="form-check">
+        <input class="form-check-input" type="checkbox" id="check1">
+        <label class="form-check-label" for="check1">
+        Easy
+        </label>
+    </div>
+            </div>
+
+            <div class="col-lg-6">
+    <div class="form-check">
+        <input class="form-check-input" type="checkbox" id="check1">
+        <label class="form-check-label" for="check1">
+        Medium
+        </label>
+    </div>
+            </div>
+        </div>
+    </div>
+    <br> 
+    <hr>
+
+            <div>
+        <h5> Min Age :</h5>
+        
+        <div class="row check">
+            <div class="col-lg-6">
+    <div class="form-check">
+        <input class="form-check-input" type="checkbox" id="check1">
+        <label class="form-check-label" for="check1">
+        0
+        </label>
+    </div>
+            </div>
+
+            <div class="col-lg-6">
+    <div class="form-check">
+        <input class="form-check-input" type="checkbox" id="check1">
+        <label class="form-check-label" for="check1">
+        16
+        </label>
+    </div>
+            </div>
+
+            <div class="col-lg-6">
+    <div class="form-check">
+        <input class="form-check-input" type="checkbox" id="check1">
+        <label class="form-check-label" for="check1">
+        18
+        </label>
+    </div>
+            </div>
+
+            <div class="col-lg-6">
+    <div class="form-check">
+        <input class="form-check-input" type="checkbox" id="check1">
+        <label class="form-check-label" for="check1">
+        5
+        </label>
+    </div>
+            </div>
+        </div>
+    </div>
+    </aside>
+
+    <!-- الكروت -->
+    <section class="col-lg-9 col-md-8">
+    <div class="row g-4">
+
+        <div class="col-md-6 card-1">
+        <div class="card shadow-sm rounded-3 p-3">
+            
+                            <img src="../f97061df06638a851bd17f7057bcf6fa1bb04afc (1).jpg" height="150px" alt="">
+            
+
+<div class="d-flex align-items-center container mt-3 badg">
+    <i class="fa-solid fa-clock me-1"></i>
+    <span class="ms-2">1 week</span>
+
+    <i class="fa-regular fa-envelope ms-auto"></i>
+</div>
+<br>
+    <h5>Chiang Mais</h5>
+
+    <div class="d-flex align-items-center map">
+        <i class="fa-solid fa-location-dot"></i>
+        <span class="ms-2"><p>Thailand</p></span>
+    </div>
+    <hr>
+    <p>Visit the temples and the Chiang Mai Night
+Bazaar, a huge huge market located on
+Chiang Klan Road.</p>
+<hr>
+<div class="final container">
+    <div>
+        <button>Details</button>
+    </div>
+    <div>
+        <p>from</p>
+        <h2>$490</h2>
+    </div>
+</div>
+        </div>
+        </div>
+
+
+
+        <div class="col-md-6 card-1">
+        <div class="card shadow-sm rounded-3 p-3">
+            <div class="img-box-2">
+                <img src="../b1383f3d049e7e32f8b6137191c3b673c975ca31.jpg" height="150px" alt="" width="100%">
+            </div>
+
+<div class="d-flex align-items-center container mt-3 badg-2">
+    <i class="fa-solid fa-clock me-1"></i>
+    <span class="ms-2">5 Days</span>
+
+    <i class="fa-regular fa-envelope ms-auto"></i>
+</div>
+<br>
+    <h5>Chao Phraya</h5>
+
+    <div class="d-flex align-items-center map-2">
+        <i class="fa-solid fa-location-dot"></i>
+        <span class="ms-2"><p>Thailand</p></span>
+    </div>
+    <hr>
+    <p>Boat tour in the capital of Thailand,
+Bangkok, to see the beautiful palaces and
+monuments from the water.
+</p>
+<hr>
+<div class="final-2 container">
+    <div>
+        <button>Details</button>
+    </div>
+    <div>
+        <p>from</p>
+        <h2>$98 <del>$ 134</del></h2>
+    </div>
+</div>
+        </div>
+        </div>
+
+        <div class="col-md-6 card-1">
+        <div class="card shadow-sm rounded-3 p-3">
+            <div class="img-box-3 w-100">
+                <img src="../604ae8b7bdeb76439435bcdd5226f9f7e62e314f.jpg" height="150px" alt="" width="100%">
+            </div>
+
+<div class="d-flex align-items-center container mt-3 badg-3">
+    <i class="fa-solid fa-clock me-1"></i>
+    <span class="ms-2">10 Days</span>
+
+    <i class="fa-regular fa-envelope ms-auto"></i>
+</div>
+<br>
+    <h5>Bangkok</h5>
+
+    <div class="d-flex align-items-center map-3">
+        <i class="fa-solid fa-location-dot"></i>
+        <span class="ms-2"><p>Thailand</p></span>
+    </div>
+    <hr>
+    <p>Marvelous culinary and cultural trip to the
+Thai capital with its wonderful monuments
+and Buddha statues.</p>
+<hr>
+<div class="final-3 container">
+    <div>
+        <button>Details</button>
+    </div>
+    <div>
+        <p>from</p>
+        <h2>$ 1000  <del>$ 1023</del></h2>
+    </div>
+</div>
+        </div>
+        </div>
+
+        <div class="col-md-6 card-1">
+        <div class="card shadow-sm rounded-3 p-3">
+            <div class="img-box-4 w-100">
+                <img src="../ea96ebe00b0782d3f23c6e36f523af92ef454d3d.jpg" height="150px" alt="" width="100%">
+            </div>
+
+<div class="d-flex align-items-center container mt-3 badg-4">
+    <i class="fa-solid fa-clock me-1"></i>
+    <span class="ms-2">15 Days</span>
+
+    <i class="fa-regular fa-envelope ms-auto"></i>
+</div>
+<br>
+    <h5>Nara</h5>
+
+    <div class="d-flex align-items-center map-4">
+        <i class="fa-solid fa-location-dot"></i>
+        <span class="ms-2"><p>Thailand</p></span>
+    </div>
+    <hr>
+    <p>Discover the incredible landmarks such as
+the Todai-ji temple and its famous Great
+Buddha statue.</p>
+<hr>
+<div class="final-4 container">
+    <div>
+        <button>Details</button>
+    </div>
+    <div>
+        <p>from</p>
+        <h2>$890  <del>$999</del></h2>
+    </div>
+</div>
+        </div>
+        </div>
+
+    </div>
+    </section>
+
+    </div>
+</div>
+
+    <div class="btn text-center d-flex justify-content-center m-5">
+        <a class="btn ms-2 btn-1" href="">1</a>
+        <a class="btn btn-dark ms-2" href="">2</a>
+        <a class="btn btn-dark ms-2" href="">3</a>
+        <a class="btn btn-dark ms-2" href="">4</a>
+        <a class="btn btn-dark ms-2" href="">5</a>
+        <a class="btn btn-dark ms-2" href="">6</a>
+    </div>
+
+    <div class="footer text-center pt-5 pb-5">
+        <div class="row container">
+            <div class="col-12 c0l-md-6 col-lg-4 fs-1 ">
+                <p>Travel beyond your
+imagination, with our
+Travel Agency!</p>
+            </div>
+            <div class="col-12 col-md-6 col-lg-4">
+                <h4>Address</h4>
+                <br>
+                <h6>1080 Brickell Ave</h6>
+                <br>
+                <h6>Miami - Florida</h6>
+                <br>
+                <h6>U.S. of America</h6>
+                <br>
+                <i class="fa-brands fa-facebook ms-4"></i>
+                <i class="fa-brands fa-youtube ms-4"></i>
+                <i class="fa-brands fa-twitter ms-4"></i>
+            </div>
+            <div class="col-12 col-md-6 col-lg-4">
+                <h3>Contact</h3>
+                <br>
+                <button>info@travel.com</button>
+                <br>
+                <br>
+                <h2>+ 01 483 593 284</h2>
+                
+            </div>
+        </div>
+    </div>
+
+    <!-- Jquery File -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <!-- Owl Carousel JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+    <!-- Bootstrap Js file -->
+    <script src=" ./js/bootstrap.bundle.min.js"></script>
+    <!-- AOS Library  -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <!-- Swiper library -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <!-- MixitUp library -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/mixitup/3.3.1/mixitup.min.js"></script>
+    <!-- Type.js library  -->
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <!-- My Script file  -->
+    <script src="./js/script.js"></script>
+
+</body>
+</html>
